@@ -7,7 +7,7 @@ body {
   align-items: center;
   justify-content: center;
   overflow-x: hidden;
-  background-image: url('https://astro15.neocities.org/test/retrobooktestsite/assets/background/white_background.png');
+  background-image: url('https://retrobook.uk/assets/background/white_background.png');
   background-size: cover;
   background-attachment: fixed;
 }
@@ -43,7 +43,7 @@ li {
 }
 
 .menubar_container {
-  background-image: url('https://astro15.neocities.org/test/retrobooktestsite/assets/background/blue_background.png');
+  background-image: url('https://retrobook.uk/assets/background/blue_background.png');
   height: 67px !important;
   width: 100% !important; 
   position: fixed !important;
